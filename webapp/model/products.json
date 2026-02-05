@@ -1,0 +1,69 @@
+{
+    "ProductCount": 8,
+    "Products": [
+        {
+            "ProductId": "PROD-001",
+            "Name": "Laptop Pro 15",
+            "Category": "Elektronik",
+            "Price": 1299.99,
+            "Stock": 25,
+            "Description": "Leistungsstarker Laptop mit 15 Zoll Display"
+        },
+        {
+            "ProductId": "PROD-002",
+            "Name": "Wireless Maus",
+            "Category": "Zubehör",
+            "Price": 29.99,
+            "Stock": 150,
+            "Description": "Ergonomische kabellose Maus"
+        },
+        {
+            "ProductId": "PROD-003",
+            "Name": "USB-C Hub",
+            "Category": "Zubehör",
+            "Price": 49.99,
+            "Stock": 0,
+            "Description": "7-in-1 USB-C Docking Station"
+        },
+        {
+            "ProductId": "PROD-004",
+            "Name": "Cloud IDE Lizenz",
+            "Category": "Software",
+            "Price": 9.99,
+            "Stock": 999,
+            "Description": "Monatliche Lizenz für Cloud-basierte Entwicklungsumgebung"
+        },
+        {
+            "ProductId": "PROD-005",
+            "Name": "Mechanische Tastatur",
+            "Category": "Zubehör",
+            "Price": 89.99,
+            "Stock": 5,
+            "Description": "RGB Mechanische Tastatur mit Cherry MX Switches"
+        },
+        {
+            "ProductId": "PROD-006",
+            "Name": "Monitor 27 Zoll",
+            "Category": "Elektronik",
+            "Price": 449.00,
+            "Stock": 12,
+            "Description": "4K IPS Monitor mit USB-C Anschluss"
+        },
+        {
+            "ProductId": "PROD-007",
+            "Name": "Antivirus Suite",
+            "Category": "Software",
+            "Price": 39.99,
+            "Stock": 0,
+            "Description": "Jahresabonnement für Virenschutz"
+        },
+        {
+            "ProductId": "PROD-008",
+            "Name": "Webcam HD",
+            "Category": "Elektronik",
+            "Price": 69.99,
+            "Stock": 38,
+            "Description": "1080p Webcam mit integriertem Mikrofon"
+        }
+    ]
+}

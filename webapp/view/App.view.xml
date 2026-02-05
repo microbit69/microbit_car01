@@ -1,0 +1,80 @@
+<mvc:View
+    controllerName="ui5app.controller.App"
+    xmlns="sap.m"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:l="sap.ui.layout">
+
+    <Shell>
+        <App>
+            <Page title="{i18n>pageTitle}" enableScrolling="true">
+                <headerContent>
+                    <ToolbarSpacer />
+                    <SearchField
+                        width="300px"
+                        placeholder="{i18n>searchPlaceholder}"
+                        liveChange="onSearch" />
+                </headerContent>
+                <content>
+                    <IconTabBar id="idIconTabBar" select="onTabSelect" selectedKey="all">
+                        <items>
+                            <IconTabFilter key="all" text="{i18n>tabAll}" count="{/ProductCount}" />
+                            <IconTabFilter key="available" text="{i18n>tabAvailable}" iconColor="Positive" />
+                            <IconTabFilter key="outOfStock" text="{i18n>tabOutOfStock}" iconColor="Negative" />
+                        </items>
+                    </IconTabBar>
+                    <Table
+                        id="productTable"
+                        items="{/Products}"
+                        growing="true"
+                        growingThreshold="10"
+                        alternateRowColors="true"
+                        sticky="ColumnHeaders">
+                        <headerToolbar>
+                            <OverflowToolbar>
+                                <Title text="{i18n>tableTitle}" />
+                                <ToolbarSpacer />
+                                <Button
+                                    icon="sap-icon://add"
+                                    text="{i18n>addProduct}"
+                                    type="Emphasized"
+                                    press="onAddProduct" />
+                            </OverflowToolbar>
+                        </headerToolbar>
+                        <columns>
+                            <Column><Text text="{i18n>colName}" /></Column>
+                            <Column><Text text="{i18n>colCategory}" /></Column>
+                            <Column hAlign="End"><Text text="{i18n>colPrice}" /></Column>
+                            <Column hAlign="Center"><Text text="{i18n>colStock}" /></Column>
+                            <Column hAlign="Center"><Text text="{i18n>colStatus}" /></Column>
+                            <Column hAlign="Center"><Text text="{i18n>colActions}" /></Column>
+                        </columns>
+                        <items>
+                            <ColumnListItem type="Active" press="onItemPress">
+                                <cells>
+                                    <ObjectIdentifier title="{Name}" text="{ProductId}" />
+                                    <Text text="{Category}" />
+                                    <ObjectNumber
+                                        number="{ path: 'Price', type: 'sap.ui.model.type.Currency', formatOptions: { showMeasure: false } }"
+                                        unit="EUR" />
+                                    <ObjectNumber number="{Stock}" />
+                                    <ObjectStatus
+                                        text="{ path: 'Stock', formatter: '.formatStatus' }"
+                                        state="{ path: 'Stock', formatter: '.formatStatusState' }" />
+                                    <Button icon="sap-icon://delete" type="Transparent" press="onDeleteProduct" />
+                                </cells>
+                            </ColumnListItem>
+                        </items>
+                    </Table>
+                </content>
+                <footer>
+                    <Toolbar>
+                        <ToolbarSpacer />
+                        <Text text="UI5 Demo App - Keine Backend-Verbindung erforderlich" />
+                        <ToolbarSpacer />
+                    </Toolbar>
+                </footer>
+            </Page>
+        </App>
+    </Shell>
+
+</mvc:View>

@@ -1,0 +1,8 @@
+{
+    "name": "ui5-produktverwaltung",
+    "version": "1.0.0",
+    "description": "Einfache UI5 Applikation ohne Backend",
+    "scripts": {
+        "start": "npx serve . -l 8080 --cors"
+    }
+}
